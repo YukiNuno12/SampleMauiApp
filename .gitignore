@@ -1,0 +1,20 @@
+## .NET / Visual Studio / Rider
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+## Android / iOS
+*.keystore
+*.jks
+*.p12
+*.key
+*.mobileprovision
